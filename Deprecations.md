@@ -2,7 +2,7 @@
 
 This document tracks deprecated features and APIs that are still shipped but scheduled for removal. Maintainers should review this list before each release to decide whether any items are due for removal.
 
-For the version compatibility policy that bounds these support windows, see the latest `Release.md`.
+For the version compatibility policy that bounds these support windows, see the latest [[Release]].
 
 ## Active
 
